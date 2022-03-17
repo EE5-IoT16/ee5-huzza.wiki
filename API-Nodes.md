@@ -11,7 +11,7 @@ Currently only supported HTTP request types are GET and POST.
 * GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/heartRate
 * POST: This query returns back the ID of the newly added data. The required string should contain bpm and deviceId.
 
-* image
+* ![Heart Rate Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/heartRate-post.png)
 
 * The required string looks like this with the required parameters.
 
