@@ -1,0 +1,49 @@
+General remark for heartRate, accel, gyro, and temperature nodes that deviceId can not be null and before using a correct deviceId that device should be registered.
+
+If you open the links for post requests in the browser it will be sent with a GET type header so it won't work. To make it work we should use for instance Postman just like the above image).
+
+At the moment links containing data is in plain text. In the future data sent through HTTP requests will be encrypted to not expose sensitive data.
+
+## /heartRate
+
+Currently only supported HTTP request types are GET and POST.
+
+* GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/heartRate
+* POST: This query returns back the ID of the newly added data. The required string should contain bpm and deviceId.
+
+* image
+
+* The required string looks like this with the required parameters.
+
+/accel
+
+Currently only supported HTTP request types are GET and POST.
+
+GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/accel
+POST: This query returns back the ID of the newly added data. The required string should contain acceleration and deviceId.
+
+
+
+The required string looks like this with the required parameters.
+
+/gyro
+
+Currently only supported HTTP request types are GET and POST.
+
+GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/gyro
+POST: This query returns back the ID of the newly added data. The required string should contain angle, angularVelocity, and deviceId.
+
+
+
+The required string looks like this with the required parameters.
+
+/temperature
+
+Currently only supported HTTP request types are GET and POST.
+
+GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/temperature
+POST: This query returns back the ID of the newly added data. The required string should contain temperature and deviceId.
+
+
+
+The required string looks like this with the required parameters.
