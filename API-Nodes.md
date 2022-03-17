@@ -11,20 +11,20 @@ Currently only supported HTTP request types are GET and POST.
 * GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/heartRate
 * POST: This query returns back the ID of the newly added data. The required string should contain bpm and deviceId.
 
-* ![Heart Rate Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/heartRate-post.png)
+![Heart Rate Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/heartRate-post.png)
 
 * The required string looks like this with the required parameters.
 
-/accel
+## /accel
 
 Currently only supported HTTP request types are GET and POST.
 
-GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/accel
-POST: This query returns back the ID of the newly added data. The required string should contain acceleration and deviceId.
+* GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/accel
+* POST: This query returns back the ID of the newly added data. The required string should contain acceleration and deviceId.
 
+![Accelerometer Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/accel-post.png)
 
-
-The required string looks like this with the required parameters.
+* The required string looks like this with the required parameters.
 
 /gyro
 
