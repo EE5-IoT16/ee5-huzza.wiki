@@ -26,24 +26,24 @@ Currently only supported HTTP request types are GET and POST.
 
 * The required string looks like this with the required parameters.
 
-/gyro
+## /gyro
 
 Currently only supported HTTP request types are GET and POST.
 
-GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/gyro
-POST: This query returns back the ID of the newly added data. The required string should contain angle, angularVelocity, and deviceId.
+* GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/gyro
+* POST: This query returns back the ID of the newly added data. The required string should contain angle, angularVelocity, and deviceId.
 
+![Gyroscope Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/gyro-post.png)
 
+* The required string looks like this with the required parameters.
 
-The required string looks like this with the required parameters.
-
-/temperature
+## /temperature
 
 Currently only supported HTTP request types are GET and POST.
 
-GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/temperature
-POST: This query returns back the ID of the newly added data. The required string should contain temperature and deviceId.
+* GET: This results in returning back all of the data on the database. Required string for the request is: https://ee5-huzza.herokuapp.com/temperature
+* POST: This query returns back the ID of the newly added data. The required string should contain temperature and deviceId.
 
+![Temperature Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/temperature-post.png)
 
-
-The required string looks like this with the required parameters.
+* The required string looks like this with the required parameters.
