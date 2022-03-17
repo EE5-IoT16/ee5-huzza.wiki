@@ -15,7 +15,7 @@ Currently only supported HTTP request types are GET and POST.
 
 * The required string looks like [this](http://ee5-huzza.herokuapp.com/heartRate?bpm=100&deviceId=50) with the required parameters.
 
-## /accel
+## accel
 
 Currently only supported HTTP request types are GET and POST.
 
@@ -26,7 +26,7 @@ Currently only supported HTTP request types are GET and POST.
 
 * The required string looks like [this](https://ee5-huzza.herokuapp.com/accel?acceleration=5&deviceId=50) with the required parameters.
 
-## /gyro
+## gyro
 
 Currently only supported HTTP request types are GET and POST.
 
@@ -37,7 +37,7 @@ Currently only supported HTTP request types are GET and POST.
 
 * The required string looks like [this](https://ee5-huzza.herokuapp.com/gyro?deviceId=50&angle=30&angularVelocity=5) with the required parameters.
 
-## /temperature
+## temperature
 
 Currently only supported HTTP request types are GET and POST.
 
