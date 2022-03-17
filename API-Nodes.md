@@ -4,7 +4,7 @@ If you open the links for post requests in the browser it will be sent with a GE
 
 At the moment links containing data is in plain text. In the future data sent through HTTP requests will be encrypted to not expose sensitive data.
 
-## /heartRate
+## heartRate
 
 Currently only supported HTTP request types are GET and POST.
 
@@ -13,7 +13,7 @@ Currently only supported HTTP request types are GET and POST.
 
 ![Heart Rate Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/heartRate-post.png)
 
-* The required string looks like this with the required parameters.
+* The required string looks like [this](http://ee5-huzza.herokuapp.com/heartRate?bpm=100&deviceId=50) with the required parameters.
 
 ## /accel
 
@@ -24,7 +24,7 @@ Currently only supported HTTP request types are GET and POST.
 
 ![Accelerometer Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/accel-post.png)
 
-* The required string looks like this with the required parameters.
+* The required string looks like [this](https://ee5-huzza.herokuapp.com/accel?acceleration=5&deviceId=50) with the required parameters.
 
 ## /gyro
 
@@ -35,7 +35,7 @@ Currently only supported HTTP request types are GET and POST.
 
 ![Gyroscope Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/gyro-post.png)
 
-* The required string looks like this with the required parameters.
+* The required string looks like [this](https://ee5-huzza.herokuapp.com/gyro?deviceId=50&angle=30&angularVelocity=5) with the required parameters.
 
 ## /temperature
 
@@ -46,4 +46,4 @@ Currently only supported HTTP request types are GET and POST.
 
 ![Temperature Post Request Example](https://github.com/EE5-IoT16/ee5-huzza/blob/main/views/imagesForWiki/temperature-post.png)
 
-* The required string looks like this with the required parameters.
+* The required string looks like [this](https://ee5-huzza.herokuapp.com/temperature?temperature=25&deviceId=50) with the required parameters.
